@@ -12,18 +12,18 @@
 
 <br/>
 
-<!-- ========================= QUICK LINKS ========================= -->
+<!-- ========================= QUICK LINKS (flat-square keeps lowercase) ========================= -->
 <a href="mailto:md.nasim@epatner.com">
-  <img src="https://img.shields.io/badge/Email-md.nasim@epatner.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-md.nasim@epatner.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://epatner.com">
-  <img src="https://img.shields.io/badge/Website-epatner.com-1e3a8a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+  <img src="https://img.shields.io/badge/Website-epatner.com-1e3a8a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/>
 </a>
 <a href="https://linkedin.com/in/nasimubd">
-  <img src="https://img.shields.io/badge/LinkedIn-MD%20NASIM-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-MD%20NASIM-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://aipdia.com/">
-  <img src="https://img.shields.io/badge/Building%20at-aipdia-0ea5e9?style=for-the-badge&logo=openai&logoColor=white" alt="aipdia"/>
+  <img src="https://img.shields.io/badge/Building%20at-aipdia-0ea5e9?style=flat-square&logo=openai&logoColor=white" alt="aipdia"/>
 </a>
 
 </div>
@@ -154,31 +154,17 @@ Integrated ERP platform unifying finance, inventory, sales, HR, and operations �
 
 ---
 
-## 📈 Contributions
+## 📊 Activity & Analytics
 
 <div align="center">
 
-<!-- Animated contribution activity over the past year -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nasimubd&theme=tokyo-night&bg_color=0f172a&color=0ea5e9&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity%20(last%20year)" width="100%" alt="Contribution graph"/>
+<!-- Live contribution activity — auto-updates on every profile visit -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nasimubd&theme=tokyo-night&bg_color=0f172a&color=0ea5e9&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 
 <br/><br/>
 
-<!-- Snake animation of the contribution grid (requires the GitHub Action below) -->
-<img src="https://raw.githubusercontent.com/nasimubd/nasimubd/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" onerror="this.style.display='none'"/>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nasimubd&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=stars&hide_border=true&bg_color=0f172a&title_color=0ea5e9&icon_color=0ea5e9" alt="GitHub Stats"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nasimubd&theme=tokyonight&hide_border=true&background=0f172a&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9" alt="GitHub Streak"/>
+<!-- Live streak + total contributions — auto-updates from GitHub -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nasimubd&theme=tokyonight&hide_border=true&background=0f172a&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9" alt="GitHub Streak & Total Contributions"/>
 
 </div>
 
@@ -191,13 +177,13 @@ Integrated ERP platform unifying finance, inventory, sales, HR, and operations �
 I'm always open to collaborating on **AI research, agentic systems, and intelligent automation**.
 
 <a href="mailto:md.nasim@epatner.com">
-  <img src="https://img.shields.io/badge/📧%20md.nasim@epatner.com-Reach%20out-0ea5e9?style=for-the-badge" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-md.nasim@epatner.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://epatner.com">
-  <img src="https://img.shields.io/badge/🌐%20epatner.com-Visit-1e3a8a?style=for-the-badge" alt="Website"/>
+  <img src="https://img.shields.io/badge/Website-epatner.com-1e3a8a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/>
 </a>
 <a href="https://linkedin.com/in/nasimubd">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br/><br/>
