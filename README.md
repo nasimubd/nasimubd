@@ -7,7 +7,7 @@
 
 <!-- ========================= TYPING TAGLINE ========================= -->
 <a href="https://github.com/nasimubd">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Native+Research+Engineer;Designing+agentic+systems+%26+intelligent+automation;Turning+business+complexity+into+autonomous+workflows;Python+%7C+LLMs+%7C+Azure+AI+%7C+Laravel+%7C+TypeScript" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Native+Research+Engineer;Designing+agentic+systems+%26+intelligent+automation;Turning+business+complexity+into+autonomous+workflows;Python+%7C+Rust+%7C+LLMs+%7C+Azure+AI+%7C+TypeScript" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,12 +20,11 @@
   <img src="https://img.shields.io/badge/Website-epatner.com-1e3a8a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
 </a>
 <a href="https://linkedin.com/in/nasimubd">
-  <img src="https://img.shields.io/badge/LinkedIn-nasimubd-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-MD%20NASIM-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://aipdia.com/">
   <img src="https://img.shields.io/badge/Building%20at-aipdia-0ea5e9?style=for-the-badge&logo=openai&logoColor=white" alt="aipdia"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=nasimubd&label=Profile%20views&color=0ea5e9&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -42,7 +41,7 @@ class AINativeResearchEngineer:
         self.company     = "ePATNER · aipdia · eGIFTAI"
         self.focus       = [
             "Agentic AI systems & LLM orchestration",
-            "Retrieval-augmented generation (RAG) pipelines",
+            "Autonomous developer tooling with Claude Code",
             "Intelligent business automation at scale",
             "Applied research → shipped product",
         ]
@@ -54,10 +53,10 @@ class AINativeResearchEngineer:
 I'm an **AI Native Research Engineer** who builds intelligent systems end to end — from research and prototyping to production. My work sits at the intersection of **large language models, autonomous agents, and real-world enterprise automation**, translating messy business problems into reliable, self-operating AI workflows.
 
 - 🔭 Founder / builder at **[ePATNER](https://epatner.com)** — crafting AI-native business platforms
-- 🧪 Researching **agentic workflows, RAG architectures, and LLM tool-use** for production systems
+- 🧪 Researching **agentic workflows, autonomous developer tooling, and LLM systems** for production
 - ⚙️ Shipped platforms across **ERP, healthcare, and event intelligence** domains
 - 🤝 Also building with **[aipdia](https://aipdia.com/)** and **[eGIFTAI](https://github.com/eGIFTAI)**
-- 💬 Ask me about **LLM orchestration, Azure AI, RAG, and automation architecture**
+- 💬 Ask me about **LLM orchestration, Azure AI, Claude Code, and automation architecture**
 - ✉️ Reach me at **[md.nasim@epatner.com](mailto:md.nasim@epatner.com)**
 - ⚡ Fun fact: *I enjoy turning complex business problems into autonomous AI workflows.*
 
@@ -70,17 +69,22 @@ I'm an **AI Native Research Engineer** who builds intelligent systems end to end
 **AI / ML & Research**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Azure AI](https://img.shields.io/badge/Azure%20AI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLMs%20&%20Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/RAG%20Pipelines-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LLMs & Agents](https://img.shields.io/badge/LLMs%20&%20Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-**Backend & Web**
+**Systems & Backend**
 
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Quant & Domain Knowledge**
+
+![Financial Engineering](https://img.shields.io/badge/Financial%20Engineering-1e3a8a?style=for-the-badge&logo=quantconnect&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 **Data & Databases**
 
@@ -107,12 +111,22 @@ I'm an **AI Native Research Engineer** who builds intelligent systems end to end
 <tr>
 <td width="50%" valign="top">
 
+### ⚖️ Claude Counsel Plugin
+A Claude Code plugin that brings AI-assisted reasoning directly into the developer workflow — automating analysis, review, and decision support inside the terminal.
+<br/><br/>
+`Claude Code` · `Plugin` · `Agentic Tooling`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🤖 eventflow-ai
 AI-driven event intelligence system that automates planning, scheduling, and coordination workflows.
 <br/><br/>
 `TypeScript` · `LLM` · `Automation`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏥 ePATNER-eLAB
@@ -121,22 +135,12 @@ Digital Hospital Management System — centralizes patient records, lab reports,
 `Laravel` · `Healthcare` · `Workflow Automation`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📊 project-epatner (ERP)
 Integrated ERP platform unifying finance, inventory, sales, HR, and operations — streamlining and automating end-to-end business processes.
 <br/><br/>
 `Laravel` · `ERP` · `Process Automation`
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 dashboard-demo
-Interactive analytics dashboard for real-time business intelligence and data visualization.
-<br/><br/>
-`TypeScript` · `Data Viz` · `Dashboards`
 
 </td>
 </tr>
@@ -150,20 +154,31 @@ Interactive analytics dashboard for real-time business intelligence and data vis
 
 ---
 
+## 📈 Contributions
+
+<div align="center">
+
+<!-- Animated contribution activity over the past year -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nasimubd&theme=tokyo-night&bg_color=0f172a&color=0ea5e9&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity%20(last%20year)" width="100%" alt="Contribution graph"/>
+
+<br/><br/>
+
+<!-- Snake animation of the contribution grid (requires the GitHub Action below) -->
+<img src="https://raw.githubusercontent.com/nasimubd/nasimubd/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" onerror="this.style.display='none'"/>
+
+</div>
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nasimubd&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0f172a&title_color=0ea5e9&icon_color=0ea5e9" alt="GitHub Stats"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nasimubd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=0ea5e9&langs_count=8" alt="Top Languages"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nasimubd&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=stars&hide_border=true&bg_color=0f172a&title_color=0ea5e9&icon_color=0ea5e9" alt="GitHub Stats"/>
 
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=nasimubd&theme=tokyonight&hide_border=true&background=0f172a&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=nasimubd&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Trophies"/>
 
 </div>
 
