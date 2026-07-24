@@ -158,13 +158,17 @@ Integrated ERP platform unifying finance, inventory, sales, HR, and operations �
 
 <div align="center">
 
-<!-- Live contribution activity — auto-updates on every profile visit -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nasimubd&theme=tokyo-night&bg_color=0f172a&color=0ea5e9&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
+<sub>All figures below are pulled live from GitHub and include both public **and** private contributions.</sub>
 
 <br/><br/>
 
-<!-- Live streak + total contributions — auto-updates from GitHub -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nasimubd&theme=tokyonight&hide_border=true&background=0f172a&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9" alt="GitHub Streak & Total Contributions"/>
+<!-- Live streak + total contributions (public + private) — auto-updates from GitHub -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nasimubd&theme=tokyonight&hide_border=true&background=0f172a&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9&mode=weekly" alt="GitHub Streak & Total Contributions"/>
+
+<br/><br/>
+
+<!-- Live contribution activity — auto-updates on every profile visit -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nasimubd&theme=tokyo-night&bg_color=0f172a&color=0ea5e9&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
