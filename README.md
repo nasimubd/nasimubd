@@ -105,9 +105,6 @@ I'm an **AI Native Research Engineer** who builds intelligent systems end to end
 
 ---
 
-
----
-
 ## 📊 Activity & Analytics
 
 <div align="center">
