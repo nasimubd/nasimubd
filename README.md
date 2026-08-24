@@ -111,8 +111,6 @@ I'm an **AI Native Research Engineer** who builds intelligent systems end to end
 
 <sub>All figures below are pulled live from GitHub and include both public **and** private contributions.</sub>
 
-<br/><br/>
-
 <!-- Live contribution activity — auto-updates on every profile visit -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=nasimubd&theme=tokyo-night&bg_color=0f172a&color=0ea5e9&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 
