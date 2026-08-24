@@ -114,7 +114,6 @@ I'm an **AI Native Research Engineer** who builds intelligent systems end to end
 <br/><br/>
 
 <!-- Live streak + total contributions (public + private) — auto-updates from GitHub -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nasimubd&theme=tokyonight&hide_border=true&background=0f172a&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9&mode=weekly" alt="GitHub Streak & Total Contributions"/>
 
 <br/><br/>
 
